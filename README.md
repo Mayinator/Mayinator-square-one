@@ -1,5 +1,5 @@
-# Mayinator-Square-One
-This repository contains the files that were to be submitted for the Square One Task by IITG.ai club. 
+# Mayinator-square-one
+This repository contains the files that were to be submitted for the Square One Task by IITG.ai club.
 # Square One Recruitment Task 1 - Chess Player Elo Prediction
 # Candidate Information
 **Name:** Mayank Hegde
