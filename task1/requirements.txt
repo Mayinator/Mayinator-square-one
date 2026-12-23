@@ -1,0 +1,9 @@
+Requirements of Python Packages for the Model of Task 1 : 
+pandas
+numpy
+matplotlib
+scikit-learn
+lightgbm
+xgboost
+catboost
+torch
